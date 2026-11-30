@@ -23,6 +23,16 @@ bun i
 bun dev
 ```
 
+## Brand Kit
+
+The logo, favicons, and app icons come from the Omni product catalog (omni-api owns every product logo), not from hand-kept files. `bun brand:sync` pulls the kit for the `productId` in `src/lib/config/app.config.ts` into `public/brand/`, and the output is committed so builds never depend on the network.
+
+```bash
+bun brand:sync
+```
+
+Run it again whenever the logo changes in the catalog, then commit `public/brand/` and `public/favicon.ico`. A network failure or unknown product prints a warning and leaves the committed kit in place. The header, landing hero, and 404 page render `/brand/mark.svg`.
+
 ## Building
 
 ```bash
