@@ -61,7 +61,7 @@ const Header = () => {
           <div className="flex items-center gap-6">
             <InternalLink to="/" variant="unstyled" className="-ml-4 gap-2">
               <img
-                src="/img/taproot-mark.svg"
+                src="/brand/mark.svg"
                 alt=""
                 aria-hidden
                 className="h-6 w-6"

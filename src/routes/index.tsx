@@ -143,12 +143,7 @@ function HeroSection() {
         )}
       >
         <div className="flex h-16 w-16 items-center justify-center rounded-2xl border border-primary/20 bg-primary/10 shadow-[0_0_50px_-12px] shadow-primary/50">
-          <img
-            src="/img/taproot-mark.svg"
-            alt=""
-            aria-hidden
-            className="h-9 w-9"
-          />
+          <img src="/brand/mark.svg" alt="" aria-hidden className="h-9 w-9" />
         </div>
 
         <h1 className="font-bold text-4xl leading-tight tracking-tight sm:text-5xl lg:text-6xl">
