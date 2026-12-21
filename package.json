@@ -46,7 +46,7 @@
     "vite-plugin-mkcert": "^1.17.9"
   },
   "dependencies": {
-    "@omnidotdev/thornberry": "github:omnidotdev/thornberry#372ebb2",
+    "@omnidotdev/thornberry": "github:omnidotdev/thornberry#v0.19.0",
     "@ark-ui/react": "^5.30.0",
     "@icons-pack/react-simple-icons": "^13.8.0",
     "@tailwindcss/vite": "^4.1.18",
@@ -61,7 +61,6 @@
     "lucide-react": "^0.562.0",
     "react": "^19.2.3",
     "react-dom": "^19.2.3",
-    "react-hotkeys-hook": "^5.3.2",
     "sonner": "^2.0.7",
     "srvx": "^0.11.13",
     "tailwind-merge": "^3.4.0",

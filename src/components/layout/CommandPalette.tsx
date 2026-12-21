@@ -3,7 +3,7 @@ import { CommandPalette as CommandPaletteShell } from "@omnidotdev/thornberry/co
 import {
   GLOBAL_HOTKEYS,
   hotkeyLabel,
-  useHotkeys,
+  useHotkey,
 } from "@omnidotdev/thornberry/use-hotkeys";
 import { BookOpen, Boxes, Gauge, MoonStar, Workflow } from "lucide-react";
 
@@ -24,16 +24,16 @@ const scrollToSection = (id: string) => {
  * shared Thornberry palette so Taproot shares the same behavior as every other Omni
  * product; this wrapper only supplies Taproot's own actions: jumping to a landing
  * section, opening the docs or repo, and toggling the theme. The shell owns the
- * open state and the mod+k hotkey, so no local open state is needed here.
+ * open state and the Mod+K hotkey, so no local open state is needed here.
  */
 const CommandPalette = () => {
   const { theme, setTheme } = useTheme();
 
   const toggleTheme = () => setTheme(theme === "dark" ? "light" : "dark");
 
-  // App-wide theme shortcut. react-hotkeys-hook ignores form fields by default,
-  // so this never fires while typing in the palette input
-  useHotkeys(GLOBAL_HOTKEYS.toggleTheme, toggleTheme);
+  // App-wide theme shortcut. A single key never fires while a form field has
+  // focus, so typing in the palette input is unaffected
+  useHotkey(GLOBAL_HOTKEYS.toggleTheme, toggleTheme);
 
   const commands: CommandAction[] = [
     {
